@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────
+# Large data files — never commit these
+# ─────────────────────────────────────────────
+data/raw/
+data/fastq/
+data/trimmed/
+data/aligned/
+reference/
+
+# Keep the counts directory structure but not the data
+data/counts/*.txt
+data/counts/*.summary
+
+# ─────────────────────────────────────────────
+# QC outputs (large HTML / zip files)
+# ─────────────────────────────────────────────
+qc/fastqc/
+qc/fastp/
+qc/multiqc_report.html
+qc/multiqc_data/
+
+# Keep the log files (small, useful for reproducibility)
+# logs/ — tracked intentionally
+
+# ─────────────────────────────────────────────
+# OS / IDE artifacts
+# ─────────────────────────────────────────────
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ─────────────────────────────────────────────
+# Temporary files
+# ─────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*~
